@@ -1,0 +1,25 @@
+package com.example.inventory_service.Iservice;
+
+import java.util.List;
+
+import org.springframework.stereotype.Service;
+
+import com.example.inventory_service.Entity.Inventory;
+import com.example.inventory_service.repository.InventoryRepo;
+
+@Service
+public class IService {
+	private final InventoryRepo repo;
+
+    public IService(InventoryRepo repo) {
+        this.repo = repo;
+    }
+
+    public Inventory save(Inventory inventory) {
+        return repo.save(inventory);
+    }
+
+    public List<Inventory> getAll() {
+        return repo.findAll();
+    }
+}

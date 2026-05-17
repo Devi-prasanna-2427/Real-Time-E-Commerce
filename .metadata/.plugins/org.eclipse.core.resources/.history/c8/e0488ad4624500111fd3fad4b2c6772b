@@ -1,0 +1,26 @@
+package com.example.inventory_service.Controller;
+
+import java.util.List;
+
+import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RestController;
+
+@RestController
+@RequestMapping("/inventory")
+public class IController {
+	private final InventoryService service;
+
+    public IController(InventoryService service) {
+        this.service = service;
+    }
+
+    @PostMapping
+    public Inventory create(@RequestBody Inventory inv) {
+        return service.save(inv);
+    }
+
+    @GetMapping
+    public List<Inventory> getAll() {
+        return service.getAll();
+    }
+}

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="MavenProjectImportWizardPage">
+		<list key="rootDirectory">
+			<item value="C:\Users\mdevi\eclipse\java-2025-06\RealTime\Payment-service"/>
+			<item value="C:\Users\mdevi\eclipse\java-2025-06\RealTime\Nexora"/>
+			<item value="C:\Users\mdevi\eclipse\java-2025-06\RealTime\payment-service"/>
+			<item value="C:\Users\mdevi\eclipse\java-2025-06\RealTime\inventory-service"/>
+			<item value="C:\Users\mdevi\eclipse\java-2025-06\RealTime\order-service"/>
+			<item value="C:\Users\mdevi\eclipse\java-2025-06\RealTime\product-service"/>
+			<item value="C:\Users\mdevi\eclipse\java-2025-06\RealTime\config-server"/>
+			<item value="C:\Users\mdevi\eclipse\java-2025-06\RealTime\api-gateway"/>
+			<item value="C:\Users\mdevi\eclipse\java-2025-06\RealTime\Discovery-Server"/>
+			<item value="C:\Users\mdevi\eclipse\java-2025-06\RealTime\User-Service"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="org.eclipse.m2e.core.pom.overview">
+	</section>
+	<section name="org.eclipse.m2e.core.pom.dependencies">
+	</section>
+</section>

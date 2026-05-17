@@ -1,0 +1,5 @@
+package com.example.Payment_service.Service;
+
+public class PaymentService {
+
+}
